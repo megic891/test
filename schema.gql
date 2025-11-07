@@ -1,0 +1,28 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Query {
+  sayHello: String!
+}
+
+type Mutation {
+  login(input: LoginInput!): String!
+  verifyCode(input: VerifyCodeInput!): String!
+  forgotPassword(input: ForgotPasswordInput!): String!
+  register(email: String!, password: String!): String!
+}
+
+input LoginInput {
+  email: String!
+  password: String!
+}
+
+input VerifyCodeInput {
+  email: String!
+  code: String!
+}
+
+input ForgotPasswordInput {
+  email: String!
+}
